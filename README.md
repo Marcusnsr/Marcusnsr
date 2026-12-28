@@ -1,6 +1,6 @@
 # Hi, I'm Marcus
 
-I'm finishing my MSc in Computer Science at the University of Copenhagen, with a focus on **medical AI** and **computer vision**. I like working where software, machine learning and real problems meet, especially in healthcare.
+I'm finishing my MSc in Computer Science at the University of Copenhagen, with a focus on medical AI and computer vision. I like working where software, machine learning and real problems meet, especially in healthcare.
 
 **[marcusnsr.dk](https://marcusnsr.dk/)** · [LinkedIn](https://www.linkedin.com/in/marcus-rasmussen-a8b5a9151/)
 
@@ -14,7 +14,7 @@ I'm finishing my MSc in Computer Science at the University of Copenhagen, with a
 
 | Project | What it is |
 | --- | --- |
-| [**infant-brain-age**](https://github.com/Marcusnsr/infant-brain-age) | MSc thesis (grade 12, the highest). A small 3D CNN that estimates an infant's brain age from an MRI scan, and an analysis of what it looks at. |
+| [**infant-brain-age**](https://github.com/Marcusnsr/infant-brain-age) | MSc thesis (grade 12). A small 3D CNN that estimates an infant's brain age from an MRI scan, and an analysis of what it looks at. |
 | [**cross-species-pathology**](https://github.com/Marcusnsr/cross-species-pathology) | Project with Novo Nordisk (grade 12). Can AI models built for human tissue analyse rat toxicology slides without retraining? |
 | [**Bachelor**](https://github.com/Marcusnsr/Bachelor) | BSc thesis (grade 12). Finds neutrophils in whole-slide tissue images from patients with inflammatory bowel disease. |
 | [**TrafficPulse**](https://github.com/Marcusnsr/TrafficPulse) | Detects and tracks cars, bikes and pedestrians in video. Selected to pitch for investors at Digital Tech Summit 2023. |
